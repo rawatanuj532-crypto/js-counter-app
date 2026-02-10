@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 500px;
+            width: 500px;
+            background-color: antiquewhite;
+            border-radius: 5px;
+            border: none;
+            box-shadow: 0px 0px 5px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .buttons .increment-btn {
+            padding: 10px;
+            background-color: red;
+            border-radius: 7px;
+            border: none;
+            color: white;
+            font-weight: 600;
+        }
+        .buttons .increment-btn:hover {
+            background-color: rgb(171, 38, 38);  
+        }
+
+        .buttons .decrement-btn {
+            padding: 10px;
+            background-color: blue;
+            border-radius: 7px;
+            border: none;
+            color: white;
+            font-weight: 600;
+        }
+         .buttons .decrement-btn:hover{
+            background-color: rgb(26, 26, 172);
+           
+        }
+
+        .buttons .reset-btn {
+            padding: 10px;
+            background-color: violet;
+            border-radius: 7px;
+            border: none;
+            color: white;
+            font-weight: 600;
+        }
+        .buttons .reset-btn:hover {
+            background-color: rgb(180, 98, 180);
+            
+        }
+
+        .display {
+            height: 100px;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            font-weight: 600;
+        }
+        .heading{
+            height: 40px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="heading">
+            <h1>Counter App</h1>
+        </div>
+
+        <div class="display">0</div>
+        <div class="buttons">
+            <button class="increment-btn" class="btn">increment</button>
+            <button class="decrement-btn" class="btn">decrement</button>
+            <button class="reset-btn" class="btn">reset</button>
+        </div>
+    </div>
+
+    <script>
+        let i=0;
+        let display = document.querySelector('.display');
+        let incrementbtn = document.querySelector('.increment-btn');
+        let decrementbtn = document.querySelector('.decrement-btn');
+        let resetbtn = document.querySelector('.reset-btn');
+
+        function add(){
+            i++;
+            display.innerText=i;
+        }
+         function subtract(){
+            i--;
+            display.innerText=i;
+        }
+        function reset(){
+            i=0;
+            display.innerText=i;
+        }
+        incrementbtn.addEventListener('click', add);
+        decrementbtn.addEventListener('click', subtract);
+        resetbtn.addEventListener('click', reset);
+    </script>
+</body>
+
+</html>
